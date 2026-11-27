@@ -31,6 +31,7 @@
         "OpensslVersionCheckNoOpenssl": "Din PHP-opsætning bruger hverken OpenSSL eller curl, så der er ikke noget at kontrollere.",
         "OpensslVersionCheckNotOutdated": "Din OpenSSL-version (%s) er ikke særlig gammel. Kontrollér alligevel, om der er kendte sårbarheder i den, og opdater den om nødvendigt.",
         "OpensslVersionCheckOutdated": "Din OpenSSL-version (%s) er ret gammel. Kontrollér, om der er kendte sårbarheder i den, og opdater den om nødvendigt.",
+        "PhpIniCheckIsDisabled": "%s er aktiveret",
         "PhpIniCheckIsEnabled": "%s er aktiveret",
         "PhpIniCheckLabel": "Indstillinger i php.ini",
         "PhpIniCheckShouldBeDisabled": "%s bør være deaktiveret",
