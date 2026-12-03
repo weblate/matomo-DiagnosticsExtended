@@ -16,7 +16,7 @@
         "MatomoJSCheckFailedCurlTip": "próbálja meg futtatni a(z) %s parancsot a szerverén, és ellenőrizze, hogy sikerül-e lekérni a fájlt",
         "MatomoJSCheckGzipped": "A matomo.js tömörítve kerül továbbításra.",
         "MatomoJSCheckMIMEError": "A matomo.js fájlt „application/javascript” Content-Type fejléccel kell továbbítani. Jelenleg a következőt használja: „%s”.",
-        "MatomoJSCheckNotGzipped": "A matomo.js nem gzip-tömörítéssel kerül továbbításra. Érdemes beállítani a gzip-tömörítést a .js fájlokhoz, mivel ez akár 60 %-kal is csökkentheti a fájl méretét.",
+        "MatomoJSCheckNotGzipped": "A matomo.js nem gzip-tömörítéssel kerül továbbításra. Érdemes beállítani a gzip-tömörítést a .js fájlokhoz; az elérhető fájlméret-csökkenés akár 60 %.",
         "MatomoJSCheckUnknown": "A Matomo nem tudta ellenőrizni, hogy a matomo.js megfelelően lekérhető-e.",
         "NotificationText": "Engedélyezte a DiagnosticsExtended bővítményt. Ez néhány további kísérleti rendszerellenőrzéssel egészíti ki ezt az oldalt, 🧪 jelöléssel, amelyek segíthetnek a Matomo-példány hibáinak felderítésében. Előfordulhatnak téves pozitív és téves negatív eredmények, ezért ne tekintse az eredményeket biztosnak, hanem ellenőrizze saját maga is, ha valami hibásnak tűnik. A bővítménnyel kapcsolatos problémákat jelezze a %1$sfórumon%2$s, vagy %3$shozzon létre egy GitHub-hibajegyet%4$s, hogy javíthassuk az ellenőrzéseket.",
         "NotificationTitle": "A DiagnosticsExtended névjegye",
@@ -30,6 +30,19 @@
         "OpensslVersionCheckLabel": "Az OpenSSL verziójának ellenőrzése",
         "OpensslVersionCheckNoOpenssl": "A PHP-beállítás nem használ OpenSSL-t vagy curlt, ezért nincs mit ellenőrizni.",
         "OpensslVersionCheckNotOutdated": "Az OpenSSL használt verziója (%s) nem túl régi. Ennek ellenére ellenőrizze, vannak-e benne ismert sebezhetőségek, és szükség esetén frissítse.",
-        "PhpVersionCheckLabel": "PHP verzió"
+        "OpensslVersionCheckOutdated": "Az OpenSSL használt verziója (%s) meglehetősen régi. Ellenőrizze, vannak-e benne ismert sebezhetőségek, és szükség esetén frissítse.",
+        "PhpIniCheckIsEnabled": "A(z) %s engedélyezve van",
+        "PhpIniCheckLabel": "A php.ini beállításai",
+        "PhpIniCheckShouldBeDisabled": "A(z) %s beállítást le kell tiltani",
+        "PhpIniCheckShouldBeEnabled": "A(z) %s beállítást engedélyezni kell",
+        "PhpUserCheckLabel": "A PHP root felhasználóként fut",
+        "PhpUserCheckWarning": "Úgy tűnik, a PHP root felhasználóként fut. Ha nem Docker-konténerben használja a Matomót, ellenőrizze a beállításokat.",
+        "PhpVersionCheckEol": "A PHP csapata már nem nyújt biztonsági támogatást a használt PHP-verzióhoz (%1$s), %2$s óta. Frissítsen egy újabb verzióra",
+        "PhpVersionCheckLabel": "PHP verzió",
+        "PhpVersionCheckLatestVersion": "A PHP %s legújabb verzióját használja",
+        "PhpVersionCheckNoInformation": "A használt PHP-verzióról (%s) nem áll rendelkezésre információ",
+        "PhpVersionCheckNotEol": "A PHP csapata %2$s időpontig nyújt biztonsági támogatást a használt PHP-verzióhoz (%1$s).",
+        "PhpVersionCheckNotWorking": "A Matomo nem tudta ellenőrizni, hogy a használt PHP-verzió naprakész-e",
+        "PhpVersionCheckOutdated": "Újabb PHP-javítóverzió (%1$s) érhető el. Ön a(z) %2$s verziót használja. Frissítsen a lehető leghamarabb"
     }
 }
